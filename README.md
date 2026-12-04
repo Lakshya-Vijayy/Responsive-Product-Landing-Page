@@ -57,5 +57,5 @@ Noise-Buds-N1/
 - Custom CSS is used for animations and visual effects.
 
 ## Author
-
+***Lakshya Vijay*
 Created as a frontend development project to practice HTML, CSS, responsive design, and UI development.
