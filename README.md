@@ -56,7 +56,5 @@ Noise-Buds-N1/
 - Tailwind CSS is used for responsive layouts and styling.
 - Custom CSS is used for animations and visual effects.
 
-## Author
-**Lakshya Vijay**
-
+## Author-Lakshya Vijay
 Created as a frontend development project to practice HTML, CSS, responsive design, and UI development.
